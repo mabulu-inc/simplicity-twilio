@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-14
+
 ### Changed
 
 - Maintenance release with **no behavior changes**: the published code is the
@@ -58,7 +60,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - First release: a small client for sending and checking Twilio Verify codes by
   SMS or email, with no global state and no environment variables.
 
-[Unreleased]: https://github.com/mabulu-inc/simplicity-twilio/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/mabulu-inc/simplicity-twilio/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/mabulu-inc/simplicity-twilio/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/mabulu-inc/simplicity-twilio/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/mabulu-inc/simplicity-twilio/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/mabulu-inc/simplicity-twilio/compare/bcdd716...v0.1.1
