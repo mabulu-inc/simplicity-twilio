@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Maintenance release with **no behavior changes**: the published code is the
+  same as 0.2.1. Development tooling is updated to current versions, and
+  release tooling no longer pulls in a vulnerable `basic-ftp` (a development
+  dependency that never reached consumers).
+
 ## [0.2.1] - 2026-11-21
 
 ### Fixed
