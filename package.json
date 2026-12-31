@@ -54,10 +54,10 @@
   "devDependencies": {
     "@release-it/keep-a-changelog": "^8.0.1",
     "@types/node": "^26.6.12",
-    "oxlint": "^1.98.0",
-    "release-it": "^21.2.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.3",
+    "oxlint": "^1.100.0",
+    "release-it": "^21.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
